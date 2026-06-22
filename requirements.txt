@@ -1,0 +1,5 @@
+# Python dependencies (pip install -r requirements.txt)
+# NOTE: Ghostscript must also be installed separately — see README.
+watchdog>=3.0.0
+tomli>=2.0.0; python_version < "3.11"
+pytest>=7.0.0

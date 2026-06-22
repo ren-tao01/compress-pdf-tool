@@ -1,0 +1,36 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Pytest cache
+.pytest_cache/
+
+# Virtual environment directories
+venv/
+.env/
+.env.*
+.venv/
+
+# Local editor and OS metadata
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local config (contains machine-specific paths) — use config.example.toml
+config.toml
+
+# Local app folders and generated output
+compressed/*
+to-compress/*
+
+# Local model or agent metadata
+.claude/
+docs/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Git metadata
+.git/

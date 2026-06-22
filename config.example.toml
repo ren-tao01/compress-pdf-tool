@@ -1,0 +1,7 @@
+# Copy this file to config.toml and edit the paths for your machine.
+#   Windows:  copy config.example.toml config.toml
+#   macOS/Linux:  cp config.example.toml config.toml
+input_folder = "C:/Users/you/Desktop/to-compress"
+output_folder = "C:/Users/you/Desktop/compressed"
+dpi = 150
+quality = "ebook"
